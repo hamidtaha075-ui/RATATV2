@@ -11,6 +11,8 @@
   --radius: 8px;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
+*:focus { outline: 3px solid #00a8e1; outline-offset: 2px; }
+*:focus-visible { outline: 3px solid #00a8e1; outline-offset: 2px; }
 html, body, #root { height: 100%; }
 body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--fg); font-size: 18px; overflow: hidden; }
 html[lang="ar"] body { font-family: 'Tahoma', 'Segoe UI', sans-serif; }
