@@ -2,7 +2,7 @@ name: Deploy RATATV to GitHub Pages
 
 on:
   push:
-    branches: [master]
+    branches: [master, tv-fix]
   workflow_dispatch:
 
 permissions:
